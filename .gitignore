@@ -1,0 +1,23 @@
+# MATLAB & Simulink Generated Files
+*.slxc
+*.mexw64
+*.mexa64
+*.autosave
+*.bak
+*.rpt
+*.log
+
+# Sensitive Data & Large Files (NEVER UPLOAD)
+*.mat
+*.csv
+*.xlsx
+*.h5
+
+# Simulink Project Files
+*.slxp
+*.slx.r20*
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
