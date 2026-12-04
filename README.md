@@ -13,7 +13,19 @@ Thermal Modeling: Electro-thermal coupling is incorporated to capture temperatur
 End-of-Life (EOL) Prediction: A data-driven model is applied to forecast capacity degradation.
  Dataset
 
-Algorithms are validated on the NASA Battery Prognostics Dataset (B0005), which comprises charge/discharge cycles recorded across varying temperatures and load profiles.
+The algorithms are validated on the NASA Battery Prognostics Dataset (batteries B0005, B0006, B0007, and B0018). The dataset records repeated charge/discharge cycles under the following conditions:
+
+Ambient Temperature: 24°C
+End-of-Life (EOL) Criterion: 30% capacity fade from the rated value (2.0 Ah → 1.4 Ah)
+Operation Types: Charge, discharge, and electrochemical impedance spectroscopy (EIS)
+Measured Variables:
+Voltage_measured — terminal voltage (V)
+Current_measured — output current (A)
+Temperature_measured — cell surface temperature (°C)
+Capacity — discharge capacity to a 2.7 V cutoff (Ah)
+Rectified_impedance — calibrated, smoothed internal impedance (Ω)
+
+This dataset has been used in prior work for both Remaining Useful Charge (RUC) and Remaining Useful Life (RUL) prediction tasks, and it is adopted here for the same purposes.
 
  Tools & Environment
 MATLAB / Simulink R2024b — MATLAB Function Blocks are used for custom algorithm implementation.
