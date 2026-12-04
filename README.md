@@ -30,3 +30,14 @@ This dataset has been used in prior work for both Remaining Useful Charge (RUC) 
  Tools & Environment
 MATLAB / Simulink R2024b — MATLAB Function Blocks are used for custom algorithm implementation.
  Repository Structure
+
+ Sample Results
+*(Figures and plots will be added here upon publication)*
+- SOC estimation accuracy vs. reference
+- SOH degradation curve over 168 cycles
+- 1RC model voltage response validation
+
+Contact
+For academic collaboration or PhD opportunities:
+- Email: Amal.Abdelrahman01365_Postgraduate@techedu.helwan.edu.eg
+- LinkedIn: https://www.linkedin.com/in/aml-madboly-281515250
